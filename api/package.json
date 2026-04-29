@@ -1,0 +1,13 @@
+{
+  "name": "ia-local-api",
+  "version": "1.0.0",
+  "description": "API intermedia local para Ollama con cola secuencial",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
